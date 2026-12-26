@@ -1,7 +1,7 @@
 # solana-1h-bar-paper-20261226
 
 [![make.fun · u-bryanphan-solana-1h-bar-paper-00ada55c](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-00ada55c)
-[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/Hellboys87/solana-1h-bar-paper-20261226/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-20261226/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-00ada55c)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/Hellboys87/solana-1h-bar-paper-20261226/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-00ada55c)
 [![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/Hellboys87/solana-1h-bar-paper-20261226/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-00ada55c)
 
 Deterministic paper-trading bot for 1-hour Solana bars: cross-sectional momentum with a trend filter, volatility-aware sizing, trailing exits and a cash defence when the tape falls. Long only, no leverage, paper capital only.
